@@ -1,7 +1,7 @@
 {
   "name": "vite-plugin-katabatic",
   "license": "MIT",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "type": "module",
   "repository": {
     "type": "git",
@@ -11,18 +11,25 @@
     "katabatic",
     "vite-plugin"
   ],
-  "files": ["src", "types"],
+  "files": [
+    "src",
+    "types"
+  ],
   "exports": {
     ".": {
-      "import": "./src/index.js",
-      "types": "./types/index.d.ts"
+      "types": "./types/index.d.ts",
+      "import": "./src/index.js"
     }
+  },
+  "scripts": {
+    "types": "tsc"
   },
   "devDependencies": {
     "typescript": "^5.9.3",
-    "vite": "^7.3.0"
+    "vite": "^7.3.0",
+    "vitest": "^5.1.2"
   },
   "dependencies": {
-    "@katabatic/compiler": "^1.1.9"
+    "@katabatic/compiler": "^1.2.0"
   }
 }
